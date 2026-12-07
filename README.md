@@ -5,3 +5,6 @@ You will also find the reflective statement for each respective lesson/assignmen
 
 
 **Please open the folders to view their contents.**
+
+
+[Portfolio Intro](https://github.com/Jayy2026/IST-110-Portfolio)
